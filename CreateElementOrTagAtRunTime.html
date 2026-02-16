@@ -1,0 +1,27 @@
+<html>
+<head>
+<style>
+input{
+width:200px;
+height:40px;
+border-radius:10px;
+</style>
+<script type='text/javascript'>
+
+function createHeading(){
+var myheading=document.createElement("h1");
+myheading.innerHTML="New Heading Addded";
+
+var divtag=document.getElementById("d");
+divtag.appendChild(myheading);
+}
+
+</script>
+</head>
+<body>
+<div id='d'>
+
+</div>
+<input type='button' value='Add Heading' onclick='createHeading()'/>
+</body>
+</html>

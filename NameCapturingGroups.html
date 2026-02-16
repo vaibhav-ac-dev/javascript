@@ -1,0 +1,14 @@
+<html>
+<head>
+<title>Named Capturing Groups</title>
+<script type="text/javascript">
+var str="post/2024/05/22";
+const regex=/(?<resource>\w+)\/(?<year>\d{4})\/(?<month>\d{2})\/(?<day>\d{2})/g;
+var result=str.match(regex);
+document.write(result);
+</script>
+</head>
+<body>
+
+</body>
+</html>

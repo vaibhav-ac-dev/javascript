@@ -1,0 +1,19 @@
+<html>
+<head>
+<script type='text/javascript'>
+
+function messagePrint(number){
+if(number>0){
+document.write("Good Morning<br>");
+messagePrint(--number);
+}
+}
+
+var number=parseInt(prompt("Enter a number",0));
+messagePrint(number);
+
+</script>
+</head>
+<body>
+</body>
+</html>

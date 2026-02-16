@@ -1,0 +1,25 @@
+<html>
+<head>
+<script type="text/javascript">
+function validateEmail(email){
+	let atSymbol = email.indexOf("@");
+	let dotSymbol = email.lastIndexOf(".");
+	let spaceSymbol = email.indexOf(" ");
+
+	if ((atSymbol != -1) && (atSymbol != 0) && (dotSymbol != -1) && (dotSymbol != 0) && (dotSymbol > atSymbol + 1) && (email.length > dotSymbol + 1) && (spaceSymbol == -1)) {
+		spanObject=document.getElementById("s");
+		spanObject.innerHTML="Valid Email";
+		spanObject.style.color="Green";
+	} else {
+		var spanObject=document.getElementById("s");
+		spanObject.innerHTML="Invalid Email";
+		spanObject.style.color="red";
+	}
+}
+</script>
+</head>
+<body>
+<span id="s" style="display:block;"></span>
+<input type="text" name="txt" value="" onkeyup="validateEmail(this.value)" style="width:300px;height:30px;"/>
+</body>
+</html>

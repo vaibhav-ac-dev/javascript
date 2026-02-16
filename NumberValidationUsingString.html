@@ -1,0 +1,36 @@
+<html>
+<head>
+<script type="text/javascript">
+
+function validateNumber(number){
+
+	var flag=false;
+	var spanObject;
+
+	for(var i=0;i<number.length;i++){
+		var ascii=number.charCodeAt(i);
+		var fdigit=number.charCodeAt(0);
+		if(!((ascii>=48&&ascii<=57)&&(number.length==10)&&(fdigit>=54&&fdigit<=57))){
+			flag=true;
+			break;
+		}
+	}
+	if(flag){
+		spanObject=document.getElementById("s");
+		spanObject.innerHTML="Invalid Number";
+		spanObject.style.color="red";
+	}
+	else{
+		spanObject=document.getElementById("s");
+		spanObject.innerHTML="Valid Number";
+		spanObject.style.color="Green";
+	}
+}
+
+</script>
+</head>
+<body>
+<span id="s" style="display:block;"></span>
+<input type="text" name="txt" value="" onkeyup="validateNumber(this.value)" style="width:300px;height:30px;"/>
+</body>
+</html>

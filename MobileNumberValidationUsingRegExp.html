@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>Mobile Number Validation</title>
+<script type='text/javascript'>
+function numberValidate(str){
+      let pattern=/^[6-9]{1}\d{9}$/;
+      let result=str.match(pattern);
+ 	if(result!=null){
+	var spanTag=document.getElementById("s");
+	    spanTag.innerHTML="Valid mobile number";
+	    spanTag.style.color="green";
+	}
+	else{
+	var spanTag=document.getElementById("s");
+	    spanTag.innerHTML="Invalid mobile number";
+	    spanTag.style.color="red";
+	}
+}
+</script>
+</head>
+<body>
+<span id="s" style="display:block;"></span>
+<input type='text' name='n' value='' style='width:300px;height:40px; border-radius:5px;' onkeyup="numberValidate(this.value)"/>
+</body>
+</html>

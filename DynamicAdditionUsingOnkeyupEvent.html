@@ -1,0 +1,33 @@
+<html>
+<head>
+<style>
+input{
+width:200px;
+height:40px;
+border-radius:10px;
+}
+</style>
+
+<script type='text/javascript'>
+var qty,rate;
+function acceptQty(qty){
+this.qty=parseInt(qty);
+calAddition();
+}
+
+function acceptRate(rate){
+this.rate=parseInt(rate);
+calAddition();
+}
+
+function calAddition(){
+document.getElementById("r").value=qty+rate;
+}
+</script>
+</head>
+<body>
+<input type='text' value='' onkeyup='acceptQty(this.value)'/><br><br>
+<input type='text' value='' onkeyup='acceptRate(this.value)'/><br><br>
+<input type='text' value='' id='r'/>
+</body>
+</html>

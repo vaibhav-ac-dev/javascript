@@ -1,0 +1,35 @@
+<html>
+<head>
+<script type="text/javascript">
+
+function validateName(name){
+
+	var flag=false;
+	var spanObject;
+
+	for(var i=0;i<name.length;i++){
+		var ascii=name.charCodeAt(i);
+		if(!((ascii>=65&&ascii<=90)||(ascii>=97&&ascii<=122)||(ascii==32))){
+			flag=true;
+			break;
+		}
+	}
+	if(flag){
+		spanObject=document.getElementById("s");
+		spanObject.innerHTML="Invalid Name";
+		spanObject.style.color="red";
+	}
+	else{
+		spanObject=document.getElementById("s");
+		spanObject.innerHTML="Valid Name";
+		spanObject.style.color="Green";
+	}
+}
+
+</script>
+</head>
+<body>
+<span id="s" style="display:block;"></span>
+<input type="text" name="txt" value="" onkeyup="validateName(this.value)" style="width:300px;height:30px;"/>
+</body>
+</html>

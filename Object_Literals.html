@@ -1,0 +1,32 @@
+<html>
+<head>
+<title>Object Literals</title>
+</head>
+<body>
+	<input type="text" name="id" value="" placeholder="Enter Your Id"/>
+	<input type="text" name="name" value="" placeholder="Enter Your Name"/>
+	<input type="text" name="salary" value="" placeholder="Enter Your Salary"/>
+	<input type="submit" value="click" onclick="show()"/>
+	<h3 id="eid"></h3>
+	<h3 id="ename"></h3>
+	<h3 id="esalary"></h3>
+	<script type="text/javascript">
+		let JSObject={
+			id:1,
+			name:"abc",
+			salary:10000,
+		};
+		function show(){
+	
+			JSObject.id=document.getElementsByTagName("input")[0].value;
+			JSObject.name=document.getElementsByTagName("input")[1].value;
+			JSObject.salary=document.getElementsByTagName("input")[2].value;
+
+			document.getElementById("eid").innerHTML=JSObject.id;
+			document.getElementById("ename").innerHTML=JSObject.name;
+			document.getElementById("esalary").innerHTML=JSObject.salary;
+		}
+
+	</script>
+</body>
+</html>
